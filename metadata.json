@@ -1,0 +1,5 @@
+{
+  "name": "매장-은행 입출금 대조기 (Reconciler)",
+  "description": "매장 출금 기록과 은행 입금 내역을 일시 및 금액 기준으로 비교하여 불일치 내역을 찾아주는 도구입니다.",
+  "requestFramePermissions": []
+}
